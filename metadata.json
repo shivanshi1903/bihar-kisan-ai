@@ -1,0 +1,6 @@
+{
+  "name": "Bihar KisanSathi AI",
+  "description": "Smart farming platform for Bihar featuring 38-district agricultural data analytics, AI crop planning, FasalDoctor disease detection, MausamAlert weather, MandiMitra prices, and farm profit tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
